@@ -4,13 +4,11 @@
 
 ## 公開上線
 
-檔案已經放在這個儲存庫，目前是私人的，還沒有公開網址。要公開時：
+網站放在 GitHub 組織底下，儲存庫名稱要是「組織名稱.github.io」。
 
-1. 先改 GitHub 帳號名稱（Settings → Account → Change username），帳號名稱會出現在網址裡。
-2. 到這個儲存庫的 Settings → General，把 Repository name 改成「新帳號名稱.github.io」。
-3. 同一頁最下面 Danger Zone → Change visibility，改成 Public。公開後，所有檔案任何人都看得到。
-4. Settings → Pages，Branch 選 main，按 Save。
-5. 等幾分鐘，網站就會在 https://新帳號名稱.github.io 出現。
+1. Settings → General，最下面 Danger Zone → Change visibility，改成 Public。公開後，所有檔案任何人都看得到。
+2. Settings → Pages，Branch 選 main，按 Save。
+3. 等幾分鐘，網站就會在 https://組織名稱.github.io 出現。
 
 之後想用自己的網址（例如 .com 或 .tw），要另外付網域年費，再到 Settings → Pages 的 Custom domain 設定。
 
