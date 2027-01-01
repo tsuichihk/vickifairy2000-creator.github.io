@@ -1,0 +1,14 @@
+# 店家資訊：改這裡，全站（首頁、頁尾、交通頁）會一起更新。
+address: 高雄市前鎮區二聖二路67號
+map: https://www.google.com/maps/search/?api=1&query=高雄市前鎮區二聖二路67號
+days: 週二至週日
+lunch: 11:30–14:30
+dinner: 17:30–21:00
+lunch_last: "14:00"
+dinner_last: "20:00"
+closed: 週一公休，偶爾週二休
+line: https://lin.ee/LHkxUb7
+facebook: https://www.facebook.com/TsuiChiRestaurant/
+instagram: https://www.instagram.com/tsuichi_hk/
+links: https://linktr.ee/tsuichi
+takeout: https://ec.cloudxurf.com.tw/?enterpriseID=XF00239778&shopID=A01&typeId=takeout

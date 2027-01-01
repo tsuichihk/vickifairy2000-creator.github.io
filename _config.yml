@@ -1,0 +1,11 @@
+# 網站基本設定。改完存檔，網站會自動更新。
+title: 崔記小餐館
+lang: zh-Hant-TW
+timezone: Asia/Taipei
+permalink: /:title.html
+future: true
+markdown: kramdown
+exclude: [README.md]
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}

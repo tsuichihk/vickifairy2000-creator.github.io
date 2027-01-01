@@ -1,0 +1,44 @@
+---
+layout: default
+---
+<section class="hero">
+<div>
+<h1>源自於家的<br>港式料理</h1>
+<p>使用新鮮在地的好食材，用記憶中的香港口味用心料理。</p>
+<div class="btns"><a class="btn" href="visit.html">訂位與交通</a><a class="btn alt" href="{{ site.data.shop.takeout | escape }}">外帶點餐</a></div>
+</div>
+<img src="images/storefront.jpg" alt="崔記小餐館的白色店面，牆上掛著茶壺造型的崔記招牌" width="898" height="1122">
+</section>
+<section class="info"><div class="wrap">
+<div><h2>{{ site.data.shop.days }}營業</h2><p><b>{{ site.data.shop.lunch }}<br>{{ site.data.shop.dinner }}</b></p></div>
+<div><h2>最後供餐</h2><p><b>午餐 {{ site.data.shop.lunch_last }}<br>晚餐 {{ site.data.shop.dinner_last }}</b></p></div>
+<div><h2>{{ site.data.shop.closed }}</h2><p>特休日請看 <a href="{{ site.data.shop.facebook }}">Facebook</a> 或 <a href="{{ site.data.shop.instagram }}">Instagram</a>。<br>{{ site.data.shop.address }}</p></div>
+</div></section>
+<section class="wrap split">
+<div>
+<h2>港男台女，一間小餐館</h2>
+<p>香港先生姓崔，我們便依照香港商店取名的習慣，叫它「崔記」。2013 年從復興一路的崔記茶餐廳開始，2018 年搬到二聖二路，改名崔記小餐館。</p>
+<p>怎麼使用當地的食材，怎麼把家鄉的滋味融入當地的飲食習慣，才是我們要努力的方向。</p>
+<a class="btn" href="about.html">讀崔記的故事</a>
+</div>
+<img src="images/night.jpg" alt="夜晚亮燈的崔記店面與招牌" loading="lazy">
+</section>
+<section class="care"><div class="wrap">
+<h2>那些也許沒有人注意的小事</h2>
+<ul>
+<li><h3>叉燒</h3><p>自己研發、自己醃製，一律使用溫體豬的梅花部位。</p></li>
+<li><h3>老火煲湯</h3><p>每天用滿滿的食材去煲。</p></li>
+<li><h3>食材</h3><p>少量購買市場的新鮮品，不使用廠商的冷凍半成品。</p></li>
+<li><h3>吐司</h3><p>來自品質優良的手工麵包坊。</p></li>
+<li><h3>咖啡</h3><p>義式咖啡豆，逐杯現磨。</p></li>
+<li><h3>汽水</h3><p>點一杯，開一罐。七喜是真的七喜，不是雪碧。</p></li>
+</ul>
+</div></section>
+<img class="band" src="images/interior.jpg" alt="崔記店內：木桌、吊燈與藍色霓虹燈" loading="lazy">
+<section class="wrap sec">
+<h2>崔記的文章</h2>
+<ul class="posts">
+{% assign pics = site.posts | where_exp: "p", "p.image" %}{% for p in pics limit:4 %}<li><a href="{{ p.url | remove_first: '/' }}">{% if p.image %}<img src="images/{{ p.image }}" alt="" loading="lazy">{% endif %}<h3>{{ p.title }}</h3><p>{{ p.summary }}</p></a></li>
+{% endfor %}</ul>
+<p class="more"><a class="btn" href="blog.html">看全部文章</a></p>
+</section>

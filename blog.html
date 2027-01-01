@@ -1,0 +1,10 @@
+---
+layout: default
+title: 文章
+---
+<section class="wrap sec">
+<h1>文章</h1>
+<ul class="posts">
+{% for p in site.posts %}<li><a href="{{ p.url | remove_first: '/' }}">{% if p.image %}<img src="images/{{ p.image }}" alt="" loading="lazy">{% endif %}<h2>{{ p.title }}</h2><p>{{ p.summary }}</p><p class="date">{{ p.date | date: "%Y 年 %-m 月 %-d 日" }}</p></a></li>
+{% endfor %}</ul>
+</section>

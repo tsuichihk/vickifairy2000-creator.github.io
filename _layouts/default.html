@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.title %}{{ page.title }}｜{% endif %}崔記小餐館</title>
+<meta name="description" content="{{ page.description | default: '高雄前鎮的港式小餐館。新鮮在地的食材，記憶中的香港口味。' }}">
+<meta property="og:title" content="{{ page.title | default: '崔記小餐館' }}">
+<meta property="og:image" content="images/storefront.jpg">
+<link rel="icon" href="images/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header>
+<a class="brand" href="index.html"><img src="images/logo.png" alt="" width="52" height="55"><b>崔記小餐館</b></a>
+<nav aria-label="主選單">
+{% assign here = page.nav | default: page.url %}
+<a href="about.html"{% if here == '/about.html' %} aria-current="page"{% endif %}>崔記的故事</a>
+<a href="blog.html"{% if here == '/blog.html' %} aria-current="page"{% endif %}>文章</a>
+<a href="visit.html"{% if here == '/visit.html' %} aria-current="page"{% endif %}>訂位與交通</a>
+</nav>
+</header>
+<main id="main">
+{{ content }}
+</main>
+<footer>
+<div class="wrap">
+<div><h2>崔記小餐館</h2><p><a href="{{ site.data.shop.map | uri_escape }}">{{ site.data.shop.address }}</a></p></div>
+<div><h2>營業時間</h2><p>{{ site.data.shop.days }}<br>{{ site.data.shop.lunch }}，{{ site.data.shop.dinner }}<br>{{ site.data.shop.closed }}</p></div>
+<div><h2>找到我們</h2><p><a href="{{ site.data.shop.line }}">LINE</a>、<a href="{{ site.data.shop.facebook }}">Facebook</a>、<a href="{{ site.data.shop.instagram }}">Instagram</a><br><a href="{{ site.data.shop.takeout | escape }}">外帶點餐</a>、<a href="{{ site.data.shop.links }}">其他連結</a><br><a href="privacy.html">隱私權政策</a></p></div>
+</div>
+</footer>
+</body>
+</html>
