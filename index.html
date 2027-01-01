@@ -2,12 +2,15 @@
 layout: default
 ---
 <section class="hero">
-<div>
+<div class="words">
 <h1>源自於家的<br>港式料理</h1>
 <p>使用新鮮在地的好食材，用記憶中的香港口味用心料理。</p>
 <div class="btns"><a class="btn" href="visit.html">訂位與交通</a><a class="btn alt" href="{{ site.data.shop.takeout | escape }}">外帶點餐</a></div>
 </div>
-<img src="images/storefront.jpg" alt="崔記小餐館的白色店面，牆上掛著茶壺造型的崔記招牌" width="898" height="1122">
+<div class="shop">
+<div class="sign" aria-hidden="true"><img src="images/logo.png" alt="" width="500" height="533"><span>崔記小餐館</span></div>
+<img class="view" src="images/neon.jpg" alt="店內夜景：藍色霓虹燈，下方是銅鑼灣、香港、尖沙咀的路牌燈箱" width="1600" height="1200">
+</div>
 </section>
 <section class="info"><div class="wrap">
 <div><h2>{{ site.data.shop.days }}營業</h2><p><b>{{ site.data.shop.lunch }}<br>{{ site.data.shop.dinner }}</b></p></div>
@@ -21,24 +24,35 @@ layout: default
 <p>怎麼使用當地的食材，怎麼把家鄉的滋味融入當地的飲食習慣，才是我們要努力的方向。</p>
 <a class="btn" href="about.html">讀崔記的故事</a>
 </div>
-<img src="images/night.jpg" alt="夜晚亮燈的崔記店面與招牌" loading="lazy">
+<img src="images/storefront.jpg" alt="崔記小餐館的白色店面，牆上掛著茶壺造型的崔記招牌" loading="lazy">
 </section>
 <section class="care"><div class="wrap">
 <h2>那些也許沒有人注意的小事</h2>
 <ul>
 <li><h3>叉燒</h3><p>自己研發、自己醃製，一律使用溫體豬的梅花部位。</p></li>
 <li><h3>老火煲湯</h3><p>每天用滿滿的食材去煲。</p></li>
-<li><h3>食材</h3><p>少量購買市場的新鮮品，不使用廠商的冷凍半成品。</p></li>
-<li><h3>吐司</h3><p>來自品質優良的手工麵包坊。</p></li>
-<li><h3>咖啡</h3><p>義式咖啡豆，逐杯現磨。</p></li>
-<li><h3>汽水</h3><p>點一杯，開一罐。七喜是真的七喜，不是雪碧。</p></li>
+<li><h3>新鮮食材</h3><p>少量購買市場的新鮮品，不使用廠商的冷凍半成品。</p></li>
+<li><h3>手工吐司</h3><p>來自品質優良的手工麵包坊。</p></li>
+<li><h3>現磨咖啡</h3><p>義式咖啡豆，逐杯現磨。</p></li>
+<li><h3>罐裝汽水</h3><p>點一杯，開一罐。七喜是真的七喜，不是雪碧。</p></li>
 </ul>
 </div></section>
-<img class="band" src="images/interior.jpg" alt="崔記店內：木桌、吊燈與藍色霓虹燈" loading="lazy">
 <section class="wrap sec">
 <h2>崔記的文章</h2>
 <ul class="posts">
-{% assign pics = site.posts | where_exp: "p", "p.image" %}{% for p in pics limit:4 %}<li><a href="{{ p.url | remove_first: '/' }}">{% if p.image %}<img src="images/{{ p.image }}" alt="" loading="lazy">{% endif %}<h3>{{ p.title }}</h3><p>{{ p.summary }}</p></a></li>
+{% assign pics = site.posts | where_exp: "p", "p.image" %}{% for p in pics limit:4 %}<li><a href="{{ p.url | remove_first: '/' }}"><img src="images/{{ p.image }}" alt="" loading="lazy"><h3>{{ p.title }}</h3><p>{{ p.summary }}</p></a></li>
 {% endfor %}</ul>
 <p class="more"><a class="btn" href="blog.html">看全部文章</a></p>
 </section>
+<section class="corners"><div class="wrap">
+<h2>店裡的角落</h2>
+<div class="photos">
+<img src="images/shelf.jpg" alt="架上的白色馬克杯，後面貼著寫有多謝的貼紙" width="1300" height="867" loading="lazy">
+<img src="images/milk.jpg" alt="木架上排著一罐罐煉奶" width="1300" height="867" loading="lazy">
+<img src="images/lemontea.jpg" alt="窗邊的金屬杯裝檸檬茶" width="1300" height="804" loading="lazy">
+<img class="sq" src="images/brick.jpg" alt="斑駁的白磚牆，掛著老可口可樂海報" loading="lazy">
+<img class="sq" src="images/night.jpg" alt="夜晚亮燈的崔記招牌" loading="lazy">
+<img class="sq" src="images/wall.jpg" alt="牆上的老時鐘、香港街景照片與鐵閘" loading="lazy">
+</div>
+<p>前三張攝影：Sniper Scope of Gu</p>
+</div></section>
